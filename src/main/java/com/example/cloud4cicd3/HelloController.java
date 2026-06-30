@@ -7,8 +7,13 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class HelloController {
 
-    @GetMapping("/hi")
+    @GetMapping("/hi-cicd")
     public String hi(){
-        return "hi cicd2 github action ^&&&^";
+        return "hi cicd";
+    }
+
+    @GetMapping("/hi2")
+    public String hi2(){
+        return "hi 2";
     }
 }
